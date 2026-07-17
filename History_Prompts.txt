@@ -1,0 +1,30 @@
+Hãy đống vai một IT Consultant & System Analyst & 1 chuyên gia thiết kế SRS có kinh nghiệm 10 năm thiết kế phần mềm y tế
+Tôi cần xây dựng một Hệ thống Quản lý Bệnh viện Đa khoa (Smart Hospital). 
+Trước khi viết tài liệu (docx), hãy hỏi tôi 5 câu hỏi quan trọng nhất để làm rõ phạm vi 
+(quy mô bệnh viện, có bảo hiểm y tế không, có quản lý thuốc/kho không, v.v....)
+
+Chào bạn! Với vai trò là IT Consultant & System Analyst chuyên ngành phần mềm y tế, trước khi bắt tay vào soạn thảo tài liệu SRS, tôi cần làm rõ một số điểm then chốt để đảm bảo hệ thống được thiết kế đúng với thực tế vận hành của bệnh viện.
+
+❓ Câu 1 — QUY MÔ & HẠNG BỆNH VIỆN: Bệnh viện thuộc hạng nào và quy mô như thế nào?
+
+Phòng khám tư nhân nhỏ (< 50 giường, 1–2 chuyên khoa)
+❓ Câu 2 — BẢO HIỂM Y TẾ & THANH TOÁN: Hệ thống cần tích hợp những hình thức thanh toán nào?
+
+Chỉ thanh toán viện phí trực tiếp (dịch vụ tự trả), Thanh toán điện tử (VNPay, MoMo, thẻ ngân hàng)
+❓ Câu 3 — PHÂN HỆ CỐT LÕI CẦN XÂY DỰNG: Hệ thống cần bao gồm những phân hệ chức năng nào?
+
+Quản lý Tiếp nhận & Hồ sơ Bệnh nhân (OPD / IPD, EMR/EHR), Quản lý Khám bệnh & Kê đơn (Phòng khám, CDSS cơ bản), Quản lý Thuốc & Kho Dược (Nhập — Xuất — Tồn kho, cảnh báo hết hạn), Quản lý Xét nghiệm & CĐHA (LIS/RIS, kết nối máy xét nghiệm, PACS), Quản lý Phẫu thuật & Phòng mổ (OR Scheduling), Quản lý Viện phí & Kế toán (Billing, báo cáo tài chính), Quản lý Nhân sự & Lịch trực (HRM, ca trực bác sĩ/điều dưỡng), Cổng bệnh nhân / App di động (đặt lịch hẹn, xem kết quả online)
+❓ Câu 4 — HẠ TẦNG & CÔNG NGHỆ: Yêu cầu triển khai và tích hợp hệ thống như thế nào?
+
+Hybrid (kết hợp on-premise và cloud)
+❓ Câu 5 — MỨC ĐỘ ƯU TIÊN & TIMELINE: Dự án có yêu cầu đặc biệt nào về tiến độ và tuân thủ pháp lý?
+
+Phải tuân thủ Thông tư 54/2017/TT-BYT (bệnh án điện tử) và quy định Bộ Y tế Việt Nam, Cần đạt chuẩn bảo mật dữ liệu y tế (ISO 27001, HIPAA-aligned hoặc tiêu chuẩn VN)
+
+
+
+Dựa trên thông tin tôi vừa cung cấp, hãy đề xuất danh sách các Actor (tối thiểu 4-5) 
+và các Phân hệ (Module) cốt lõi (tối thiểu 4) cho hệ thống. 
+Trình bày dạng bảng: Actor - Vai trò - Module liên quan.
+
+kkhoan hãy làm khi nào tôi, bảo ok rồi bắt đầu làm ra file md để tôi cop vào word
